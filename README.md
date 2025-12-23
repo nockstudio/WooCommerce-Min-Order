@@ -12,8 +12,8 @@ A simple and effective WordPress plugin that enforces a minimum order amount in 
 Currently, the minimum amount is defined as a constant in the code for performance and simplicity.
 
 1. Open `wc-min-order-limit.php`.
-2. Locate the line: `const MINIMUM_AMOUNT = 500000;`.
-3. Change `500000` to your desired value.
+2. Locate the line: `const MINIMUM_AMOUNT = 500;`.
+3. Change `500` to your desired value.
 
 (Future versions may include an admin settings page).
 
